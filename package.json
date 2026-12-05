@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-caveman",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "main": "lib/index.js",
   "description": "🐒 dsh 插件：让 agent 说少、读少 —— 工具输出折叠 🗜️、原文随时取回 🔁，外加一段更短的表达规则 💬",
