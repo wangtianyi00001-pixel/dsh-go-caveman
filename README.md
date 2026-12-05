@@ -1,5 +1,7 @@
 # 🐒 dsh-go-caveman
 
+> **0.1.1** 🛠️ 修复：状态条/面板的统计键用 `agent.id` 记账、却按 `sessionId` 读取，导致永远显示 0；现在统一用 `exec.agent.session.id`。
+
 > 🪨 **出处**：[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) —— *"why many token when few do trick"*。
 > 本插件按 DSH 的插件接口重写，**不是代理**，也没有复制它的 Go 实现；灵感、规则结构、两块石头的划分都来自它。
 
